@@ -1,0 +1,13 @@
+{
+  "mode": "Practice registry in Node.js memory; no Ethereum connection or browser rendering",
+  "node": "v24.14.1",
+  "credentials": 24,
+  "active": 18,
+  "revoked": 6,
+  "verificationChecks": 96,
+  "correct": 96,
+  "editedChecksRejected": 48,
+  "medianMs": 2.3659000000000106,
+  "p95Ms": 3.9843999999999937,
+  "maximumMs": 12.410699999999991
+}

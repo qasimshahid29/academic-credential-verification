@@ -1,0 +1,19 @@
+{
+  "name": "academic-credential-registry",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "compile": "hardhat compile",
+    "chain": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.cjs --network localhost",
+    "benchmark": "hardhat run scripts/evaluate.cjs",
+    "test": "node --test tests/offline.cjs"
+  },
+  "devDependencies": {
+    "hardhat": "2.22.18",
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "ethers": "6.13.5",
+    "solc": "0.8.24"
+  }
+}

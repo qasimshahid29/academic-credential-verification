@@ -1,0 +1,97 @@
+id,scenario,expected,observed,ms
+DEMO-001,Exact PDF,Verified,Verified,12.411
+DEMO-001,Edited PDF alone,Unknown,Unknown,4.837
+DEMO-001,Edited PDF and original ID,File mismatch,File mismatch,2.859
+DEMO-001,ID lookup,Active record,Active record,0.005
+DEMO-002,Exact PDF,Verified,Verified,2.514
+DEMO-002,Edited PDF alone,Unknown,Unknown,2.577
+DEMO-002,Edited PDF and original ID,File mismatch,File mismatch,2.303
+DEMO-002,ID lookup,Active record,Active record,0.004
+DEMO-003,Exact PDF,Verified,Verified,2.764
+DEMO-003,Edited PDF alone,Unknown,Unknown,2.667
+DEMO-003,Edited PDF and original ID,File mismatch,File mismatch,2.489
+DEMO-003,ID lookup,Active record,Active record,0.019
+DEMO-004,Exact PDF,Verified,Verified,3.406
+DEMO-004,Edited PDF alone,Unknown,Unknown,2.767
+DEMO-004,Edited PDF and original ID,File mismatch,File mismatch,2.883
+DEMO-004,ID lookup,Active record,Active record,0.005
+DEMO-005,Exact PDF,Verified,Verified,3.984
+DEMO-005,Edited PDF alone,Unknown,Unknown,3.831
+DEMO-005,Edited PDF and original ID,File mismatch,File mismatch,3.145
+DEMO-005,ID lookup,Active record,Active record,0.011
+DEMO-006,Exact PDF,Verified,Verified,2.384
+DEMO-006,Edited PDF alone,Unknown,Unknown,2.258
+DEMO-006,Edited PDF and original ID,File mismatch,File mismatch,2.228
+DEMO-006,ID lookup,Active record,Active record,0.003
+DEMO-007,Exact PDF,Verified,Verified,2.896
+DEMO-007,Edited PDF alone,Unknown,Unknown,2.622
+DEMO-007,Edited PDF and original ID,File mismatch,File mismatch,2.972
+DEMO-007,ID lookup,Active record,Active record,0.002
+DEMO-008,Exact PDF,Verified,Verified,2.304
+DEMO-008,Edited PDF alone,Unknown,Unknown,2.193
+DEMO-008,Edited PDF and original ID,File mismatch,File mismatch,2.137
+DEMO-008,ID lookup,Active record,Active record,0.002
+DEMO-009,Exact PDF,Verified,Verified,2.336
+DEMO-009,Edited PDF alone,Unknown,Unknown,4.762
+DEMO-009,Edited PDF and original ID,File mismatch,File mismatch,3.519
+DEMO-009,ID lookup,Active record,Active record,0.002
+DEMO-010,Exact PDF,Verified,Verified,2.716
+DEMO-010,Edited PDF alone,Unknown,Unknown,2.376
+DEMO-010,Edited PDF and original ID,File mismatch,File mismatch,2.351
+DEMO-010,ID lookup,Active record,Active record,0.002
+DEMO-011,Exact PDF,Verified,Verified,3.321
+DEMO-011,Edited PDF alone,Unknown,Unknown,2.908
+DEMO-011,Edited PDF and original ID,File mismatch,File mismatch,2.796
+DEMO-011,ID lookup,Active record,Active record,0.002
+DEMO-012,Exact PDF,Verified,Verified,2.161
+DEMO-012,Edited PDF alone,Unknown,Unknown,2.263
+DEMO-012,Edited PDF and original ID,File mismatch,File mismatch,2.329
+DEMO-012,ID lookup,Active record,Active record,0.002
+DEMO-013,Exact PDF,Verified,Verified,4.022
+DEMO-013,Edited PDF alone,Unknown,Unknown,2.731
+DEMO-013,Edited PDF and original ID,File mismatch,File mismatch,2.438
+DEMO-013,ID lookup,Active record,Active record,0.004
+DEMO-014,Exact PDF,Verified,Verified,2.207
+DEMO-014,Edited PDF alone,Unknown,Unknown,2.080
+DEMO-014,Edited PDF and original ID,File mismatch,File mismatch,2.366
+DEMO-014,ID lookup,Active record,Active record,0.002
+DEMO-015,Exact PDF,Verified,Verified,2.267
+DEMO-015,Edited PDF alone,Unknown,Unknown,3.612
+DEMO-015,Edited PDF and original ID,File mismatch,File mismatch,3.209
+DEMO-015,ID lookup,Active record,Active record,0.002
+DEMO-016,Exact PDF,Verified,Verified,2.482
+DEMO-016,Edited PDF alone,Unknown,Unknown,2.371
+DEMO-016,Edited PDF and original ID,File mismatch,File mismatch,2.626
+DEMO-016,ID lookup,Active record,Active record,0.004
+DEMO-017,Exact PDF,Verified,Verified,2.274
+DEMO-017,Edited PDF alone,Unknown,Unknown,3.301
+DEMO-017,Edited PDF and original ID,File mismatch,File mismatch,2.727
+DEMO-017,ID lookup,Active record,Active record,0.002
+DEMO-018,Exact PDF,Verified,Verified,2.455
+DEMO-018,Edited PDF alone,Unknown,Unknown,2.362
+DEMO-018,Edited PDF and original ID,File mismatch,File mismatch,2.256
+DEMO-018,ID lookup,Active record,Active record,0.002
+DEMO-019,Exact PDF,Revoked,Revoked,2.569
+DEMO-019,Edited PDF alone,Unknown,Unknown,2.575
+DEMO-019,Edited PDF and original ID,File mismatch,File mismatch,3.116
+DEMO-019,ID lookup,Revoked,Revoked,0.004
+DEMO-020,Exact PDF,Revoked,Revoked,2.470
+DEMO-020,Edited PDF alone,Unknown,Unknown,2.074
+DEMO-020,Edited PDF and original ID,File mismatch,File mismatch,2.219
+DEMO-020,ID lookup,Revoked,Revoked,0.002
+DEMO-021,Exact PDF,Revoked,Revoked,2.422
+DEMO-021,Edited PDF alone,Unknown,Unknown,3.148
+DEMO-021,Edited PDF and original ID,File mismatch,File mismatch,3.626
+DEMO-021,ID lookup,Revoked,Revoked,0.003
+DEMO-022,Exact PDF,Revoked,Revoked,2.809
+DEMO-022,Edited PDF alone,Unknown,Unknown,2.442
+DEMO-022,Edited PDF and original ID,File mismatch,File mismatch,2.197
+DEMO-022,ID lookup,Revoked,Revoked,0.002
+DEMO-023,Exact PDF,Revoked,Revoked,2.239
+DEMO-023,Edited PDF alone,Unknown,Unknown,2.202
+DEMO-023,Edited PDF and original ID,File mismatch,File mismatch,2.847
+DEMO-023,ID lookup,Revoked,Revoked,0.003
+DEMO-024,Exact PDF,Revoked,Revoked,3.133
+DEMO-024,Edited PDF alone,Unknown,Unknown,2.600
+DEMO-024,Edited PDF and original ID,File mismatch,File mismatch,2.038
+DEMO-024,ID lookup,Revoked,Revoked,0.002

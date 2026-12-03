@@ -1,0 +1,686 @@
+{
+  "network": "Sepolia",
+  "chainId": 11155111,
+  "address": "0x520e396eB44762569a6D32fDEE617657c08730f2",
+  "utc": "2026-12-03T19:06:49.484Z",
+  "correct": 28,
+  "total": 96,
+  "timing": "Warm provider; file read + SHA-256 where applicable + RPC lookup; excludes user interaction and wallet transactions.",
+  "p95Ms": 311.683,
+  "maxMs": 677.5894000000008,
+  "under10s": 96,
+  "rows": [
+    {
+      "id": "DEMO-001",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Verified",
+      "ms": 303.1059
+    },
+    {
+      "id": "DEMO-001",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 215.65190000000007
+    },
+    {
+      "id": "DEMO-001",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "File mismatch",
+      "ms": 309.7415000000001
+    },
+    {
+      "id": "DEMO-001",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Active record",
+      "ms": 187.75530000000003
+    },
+    {
+      "id": "DEMO-002",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 174.19839999999976
+    },
+    {
+      "id": "DEMO-002",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 230.57580000000007
+    },
+    {
+      "id": "DEMO-002",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 182.30249999999978
+    },
+    {
+      "id": "DEMO-002",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 235.72440000000006
+    },
+    {
+      "id": "DEMO-003",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 203.85730000000012
+    },
+    {
+      "id": "DEMO-003",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 215.4277000000002
+    },
+    {
+      "id": "DEMO-003",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 299.6731
+    },
+    {
+      "id": "DEMO-003",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 311.683
+    },
+    {
+      "id": "DEMO-004",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 298.2149000000004
+    },
+    {
+      "id": "DEMO-004",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 254.15210000000025
+    },
+    {
+      "id": "DEMO-004",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 260.3109000000004
+    },
+    {
+      "id": "DEMO-004",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 221.70309999999972
+    },
+    {
+      "id": "DEMO-005",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 284.34720000000016
+    },
+    {
+      "id": "DEMO-005",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 226.83469999999943
+    },
+    {
+      "id": "DEMO-005",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 288.85129999999936
+    },
+    {
+      "id": "DEMO-005",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 226.4948000000004
+    },
+    {
+      "id": "DEMO-006",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 239.0073000000002
+    },
+    {
+      "id": "DEMO-006",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 248.90319999999974
+    },
+    {
+      "id": "DEMO-006",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 227.67149999999947
+    },
+    {
+      "id": "DEMO-006",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 211.3043000000007
+    },
+    {
+      "id": "DEMO-007",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 274.8778999999995
+    },
+    {
+      "id": "DEMO-007",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 236.2492999999995
+    },
+    {
+      "id": "DEMO-007",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 172.84510000000046
+    },
+    {
+      "id": "DEMO-007",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 162.13659999999982
+    },
+    {
+      "id": "DEMO-008",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 166.02649999999994
+    },
+    {
+      "id": "DEMO-008",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 256.34839999999895
+    },
+    {
+      "id": "DEMO-008",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 244.14580000000024
+    },
+    {
+      "id": "DEMO-008",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 175.3155000000006
+    },
+    {
+      "id": "DEMO-009",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 166.40880000000107
+    },
+    {
+      "id": "DEMO-009",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 178.04099999999926
+    },
+    {
+      "id": "DEMO-009",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 228.748599999999
+    },
+    {
+      "id": "DEMO-009",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 268.4814000000006
+    },
+    {
+      "id": "DEMO-010",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 247.45119999999952
+    },
+    {
+      "id": "DEMO-010",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 266.89670000000115
+    },
+    {
+      "id": "DEMO-010",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 180.7570999999989
+    },
+    {
+      "id": "DEMO-010",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 175.02720000000045
+    },
+    {
+      "id": "DEMO-011",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 157.03919999999925
+    },
+    {
+      "id": "DEMO-011",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 206.25600000000122
+    },
+    {
+      "id": "DEMO-011",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 208.6833999999999
+    },
+    {
+      "id": "DEMO-011",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 208.66920000000027
+    },
+    {
+      "id": "DEMO-012",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 198.2565999999988
+    },
+    {
+      "id": "DEMO-012",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 238.5765999999985
+    },
+    {
+      "id": "DEMO-012",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 233.0699999999997
+    },
+    {
+      "id": "DEMO-012",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 283.91140000000087
+    },
+    {
+      "id": "DEMO-013",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 677.5894000000008
+    },
+    {
+      "id": "DEMO-013",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 190.39290000000074
+    },
+    {
+      "id": "DEMO-013",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 167.26360000000022
+    },
+    {
+      "id": "DEMO-013",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 663.0087999999996
+    },
+    {
+      "id": "DEMO-014",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 204.8053
+    },
+    {
+      "id": "DEMO-014",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 261.59160000000156
+    },
+    {
+      "id": "DEMO-014",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 200.89880000000085
+    },
+    {
+      "id": "DEMO-014",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 254.60339999999997
+    },
+    {
+      "id": "DEMO-015",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 205.9310000000005
+    },
+    {
+      "id": "DEMO-015",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 203.1304
+    },
+    {
+      "id": "DEMO-015",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 206.75049999999828
+    },
+    {
+      "id": "DEMO-015",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 203.96080000000075
+    },
+    {
+      "id": "DEMO-016",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 277.09070000000065
+    },
+    {
+      "id": "DEMO-016",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 293.10299999999916
+    },
+    {
+      "id": "DEMO-016",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 254.505799999999
+    },
+    {
+      "id": "DEMO-016",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 308.3195999999989
+    },
+    {
+      "id": "DEMO-017",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 196.26699999999983
+    },
+    {
+      "id": "DEMO-017",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 268.2983999999997
+    },
+    {
+      "id": "DEMO-017",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 161.1867999999995
+    },
+    {
+      "id": "DEMO-017",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 249.02999999999884
+    },
+    {
+      "id": "DEMO-018",
+      "scenario": "Exact PDF",
+      "expected": "Verified",
+      "actual": "Unknown",
+      "ms": 181.24500000000262
+    },
+    {
+      "id": "DEMO-018",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 155.6104000000014
+    },
+    {
+      "id": "DEMO-018",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 168.55059999999867
+    },
+    {
+      "id": "DEMO-018",
+      "scenario": "ID only",
+      "expected": "Active record",
+      "actual": "Unknown",
+      "ms": 265.0900999999976
+    },
+    {
+      "id": "DEMO-019",
+      "scenario": "Exact PDF",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 289.59130000000005
+    },
+    {
+      "id": "DEMO-019",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 170.1226999999999
+    },
+    {
+      "id": "DEMO-019",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 181.75530000000072
+    },
+    {
+      "id": "DEMO-019",
+      "scenario": "ID only",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 555.9700999999986
+    },
+    {
+      "id": "DEMO-020",
+      "scenario": "Exact PDF",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 223.13360000000102
+    },
+    {
+      "id": "DEMO-020",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 207.48899999999776
+    },
+    {
+      "id": "DEMO-020",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 204.685300000001
+    },
+    {
+      "id": "DEMO-020",
+      "scenario": "ID only",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 166.68900000000212
+    },
+    {
+      "id": "DEMO-021",
+      "scenario": "Exact PDF",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 190.99719999999797
+    },
+    {
+      "id": "DEMO-021",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 166.47500000000218
+    },
+    {
+      "id": "DEMO-021",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 187.49009999999907
+    },
+    {
+      "id": "DEMO-021",
+      "scenario": "ID only",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 207.3264999999992
+    },
+    {
+      "id": "DEMO-022",
+      "scenario": "Exact PDF",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 200.78799999999683
+    },
+    {
+      "id": "DEMO-022",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 309.9917999999998
+    },
+    {
+      "id": "DEMO-022",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 206.47500000000218
+    },
+    {
+      "id": "DEMO-022",
+      "scenario": "ID only",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 408.41479999999865
+    },
+    {
+      "id": "DEMO-023",
+      "scenario": "Exact PDF",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 251.16199999999662
+    },
+    {
+      "id": "DEMO-023",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 235.72169999999824
+    },
+    {
+      "id": "DEMO-023",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "Unknown",
+      "ms": 229.09310000000187
+    },
+    {
+      "id": "DEMO-023",
+      "scenario": "ID only",
+      "expected": "Revoked",
+      "actual": "Unknown",
+      "ms": 182.90740000000005
+    },
+    {
+      "id": "DEMO-024",
+      "scenario": "Exact PDF",
+      "expected": "Revoked",
+      "actual": "Verified",
+      "ms": 226.54590000000098
+    },
+    {
+      "id": "DEMO-024",
+      "scenario": "Edited PDF",
+      "expected": "Unknown",
+      "actual": "Unknown",
+      "ms": 201.15619999999763
+    },
+    {
+      "id": "DEMO-024",
+      "scenario": "Edited PDF and ID",
+      "expected": "File mismatch",
+      "actual": "File mismatch",
+      "ms": 154.47869999999966
+    },
+    {
+      "id": "DEMO-024",
+      "scenario": "ID only",
+      "expected": "Revoked",
+      "actual": "Active record",
+      "ms": 170.53100000000268
+    }
+  ]
+}
