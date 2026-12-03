@@ -2,6 +2,10 @@
 
 Blockchain Technology for Business · Qasim Shahid (24K-5601), Taha Sarwar (24K-5583), Zaki Shabbir (24K-5634)
 
+## Project report
+
+[Read the PDF report](report/Academic_Credential_Verification_Report.pdf) or [download the editable Word version](report/Academic_Credential_Verification_Report.docx).
+
 ## Current Sepolia deployment
 
 Remix confirmed deployment of CredentialRegistry on Sepolia (chain ID 11155111) at **0x520e396eB44762569a6D32fDEE617657c08730f2**. The Network form is prefilled. Run Start-Project.cmd, open http://127.0.0.1:4173 in Chrome, and choose Network then Connect registry. Wait for the Sepolia badge before issuing DEMO-001.
